@@ -21,15 +21,15 @@ Color BorderColor;
 float ConstantSpeed;
 float LerpSpeed;
 ```
-### float **.Value**
+#### float **.Value**
 El valor de la barra de progreso, va entre 0 y MaxValue (por defecto MaxValue es 100)
-### float **.MaxValue**
+#### float **.MaxValue**
 El valor máximo que la barra de progreso podrá tomar.
-### int **.BorderThickness**
+#### int **.BorderThickness**
 El ancho de los bordes internos en píxeles, no puede ser negativo.
-### ProgressChange **.ProgressType**
+#### ProgressChange **.ProgressType**
 El tipo de progresión de la barra de progreso.
-### enum **ProgressChange**
+#### enum **ProgressChange**
 Un enumerable conteniendo los tipos de progresión, sus valores son:
 * Constant
 * Lerp
@@ -39,9 +39,9 @@ Demostración de los diferentes modos, en orden:
 
 ![](https://github.com/Tilation/ImagenesPublicas/blob/main/TProgressBar2.gif)
 
-### Color .BorderColor
+#### Color .BorderColor
 Define el color del borde interno
-### float .LerpSpeed
+#### float .LerpSpeed
 El valor de velocidad a ser usado por el modo Lerp, valores validos (0; 100]
-### float .ConstantSpeed
+#### float .ConstantSpeed
 El valor de velocidad a ser usado por el modo Constant, valores validos value!=0
