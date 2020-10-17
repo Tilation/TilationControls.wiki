@@ -1,5 +1,7 @@
 # TProgressBar : UserControl
 Es una barra de progreso personalizable.
+
+![](https://github.com/Tilation/ImagenesPublicas/blob/main/TProgressBar2.gif)
 #### Velocidades de actualización del valor porcentual:
 * Velocidad constante
 * Simil Lerp (Pasos de largo decrementales)
