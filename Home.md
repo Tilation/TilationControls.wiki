@@ -1,5 +1,5 @@
 # Bienvenido a la MiniWiki
 
 ## Lista de Controles
-* TProgressBar
+* [TProgressBar](https://github.com/Tilation/TilationControls/wiki/TProgressBar)
 * TPictureBox
