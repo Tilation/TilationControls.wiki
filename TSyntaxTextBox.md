@@ -1,5 +1,5 @@
 # TSyntaxTextBox : RichTextBox
-Es un cuadro de texto, similar a la de un RichTextBox, pero con un sistema de formateo personalizable por palabras.
+Es un cuadro de texto, similar a la de un RichTextBox, pero con un sistema amigable de formateo personalizable por palabras.
 
 ![](https://github.com/Tilation/ImagenesPublicas/blob/main/Anotaci%C3%B3n%202020-10-20%20203953.png)
 ### Métodos
