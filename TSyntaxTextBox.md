@@ -39,6 +39,7 @@ List<SyntaxHighlight> highlights = new List<SyntaxHighlight>()
     new SyntaxHighlight("String"        , Color.Green   , FontStyle.Bold),
     new SyntaxHighlight("GraphicsPath"  , Color.Green   , FontStyle.Bold)
 };
+SetHighlights(highlights);
 ```
 
 ![](https://github.com/Tilation/ImagenesPublicas/blob/main/14.gif)
